@@ -5,9 +5,17 @@
     <link>https://g-pue.github.io/pdf-podcast/</link>
     <description>Automatisch aus PDF-Dokumenten erstellte Podcasts</description>
     <language>de</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:40:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:33:59 +0000</lastBuildDate>
     <itunes:author>PDF-Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>PDF anzeigen</title>
+      <description>Podcast zum Dokument „PDF anzeigen“ (30 Min., automatisch erstellt).</description>
+      <enclosure url="https://g-pue.github.io/pdf-podcast/audio/pdf-anzeigen-261207063346.mp3" length="13354128" type="audio/mpeg"/>
+      <guid isPermaLink="false">19a88e47-f821-49c0-840c-e81169fb240b</guid>
+      <pubDate>Mon, 07 Dec 2026 05:33:59 +0000</pubDate>
+      <itunes:duration>37:06</itunes:duration>
+    </item>
     <item>
       <title>Anicker Armbruster   Praxis soziologischer Theoriebildung</title>
       <description>Podcast zum Dokument „Anicker Armbruster   Praxis soziologischer Theoriebildung“ (60 Min., automatisch erstellt).</description>
