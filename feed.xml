@@ -5,9 +5,17 @@
     <link>https://g-pue.github.io/pdf-podcast/</link>
     <description>Automatisch aus PDF-Dokumenten erstellte Podcasts</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:41:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:01:37 +0000</lastBuildDate>
     <itunes:author>PDF-Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Lübke Christin   Körper Haut Hülle</title>
+      <description>Podcast zum Dokument „Lübke Christin   Körper Haut Hülle“ (60 Min., automatisch erstellt).</description>
+      <enclosure url="https://g-pue.github.io/pdf-podcast/audio/lubke-christin-korper-hau-261207070118.mp3" length="22225824" type="audio/mpeg"/>
+      <guid isPermaLink="false">3b9b7503-80ff-448f-a11e-3910fc4d909a</guid>
+      <pubDate>Mon, 07 Dec 2026 06:01:37 +0000</pubDate>
+      <itunes:duration>1:01:44</itunes:duration>
+    </item>
     <item>
       <title>Embodiment – Brand 2022 - Zur Relevanz des Koerperlich Leiblichen in der künst</title>
       <description>Podcast zum Dokument „PDF anzeigen“ (30 Min., automatisch erstellt).</description>
