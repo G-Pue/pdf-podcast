@@ -5,7 +5,7 @@
     <link>https://g-pue.github.io/pdf-podcast/</link>
     <description>Automatisch aus PDF-Dokumenten erstellte Podcasts</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:40:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:41:01 +0000</lastBuildDate>
     <itunes:author>PDF-Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
@@ -369,7 +369,7 @@
       <itunes:duration>24:36</itunes:duration>
     </item>
     <item>
-      <title>BDK Mitteilungen 2025 03</title>
+      <title>BDK – BDK Mitteilungen 2025 03</title>
       <description>Podcast zum Dokument „BDK Mitteilungen 2025 03“ (25 Min., automatisch erstellt).</description>
       <enclosure url="https://g-pue.github.io/pdf-podcast/audio/bdk-mitteilungen-2025-03-260614154824.mp3" length="8727696" type="audio/mpeg"/>
       <guid isPermaLink="false">b5373661-4c48-4678-91ee-f9fcc7d1f56f</guid>
