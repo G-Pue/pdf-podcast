@@ -5,9 +5,17 @@
     <link>https://g-pue.github.io/pdf-podcast/</link>
     <description>Automatisch aus PDF-Dokumenten erstellte Podcasts</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:40:49 +0000</lastBuildDate>
     <itunes:author>PDF-Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Doppelseitig–Druck_Starosky_2026_05.01.2026_FINAL.indd</title>
+      <description>Podcast zum Dokument „Doppelseitig–Druck_Starosky_2026_05.01.2026_FINAL.indd“ (60 Min., automatisch erstellt).</description>
+      <enclosure url="https://g-pue.github.io/pdf-podcast/audio/doppelseitigdruck_starosk-261207074019.mp3" length="23266080" type="audio/mpeg"/>
+      <guid isPermaLink="false">ad6f8be2-7a64-40ea-8bbc-313c848bef89</guid>
+      <pubDate>Mon, 07 Dec 2026 06:40:49 +0000</pubDate>
+      <itunes:duration>1:04:38</itunes:duration>
+    </item>
     <item>
       <title>Lübke Christin   Körper Haut Hülle</title>
       <description>Podcast zum Dokument „Lübke Christin   Körper Haut Hülle“ (60 Min., automatisch erstellt).</description>
